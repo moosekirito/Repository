@@ -1,0 +1,5 @@
+{
+  "name": "飲食計畫",
+  "description": "A data-driven, rational AI fitness supervisor that calculates dynamic targets, tracks nutrition/exercise, and provides direct, logic-based coaching feedback.",
+  "requestFramePermissions": []
+}
